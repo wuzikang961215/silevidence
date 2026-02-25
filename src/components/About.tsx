@@ -16,10 +16,10 @@ export default function About() {
             About Evidence AI
           </h2>
           <p className="text-gray-600 text-lg leading-relaxed">
-            We&apos;re a Sydney-based team with backgrounds in Big 4 consulting
-            and compliance technology. We&apos;ve seen firsthand how much time
-            gets wasted turning messy documentation into audit-ready evidence —
-            and we knew there had to be a better way. Evidence AI is
+            Evidence AI was built by professionals with Big 4 consulting and
+            compliance technology backgrounds. We&apos;ve seen firsthand how much
+            time gets wasted turning messy documentation into audit-ready
+            evidence — and we knew there had to be a better way. Evidence AI is
             purpose-built for the unique compliance requirements of Australian
             SIL providers, designed to work with the reality of frontline
             support work, not against it.

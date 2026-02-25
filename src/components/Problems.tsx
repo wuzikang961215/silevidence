@@ -94,8 +94,9 @@ export default function Problems() {
         >
           <blockquote className="inline-block max-w-2xl px-8 py-6 bg-blue-bg rounded-xl border-l-4 border-navy">
             <p className="text-gray-700 italic text-lg">
-              &ldquo;The average SIL team leader spends 5-7 hours per week
-              manually reviewing shift notes.&rdquo;
+              &ldquo;SIL team leaders spend hours every week manually reviewing
+              shift notes — time that could be spent on direct participant
+              support.&rdquo;
             </p>
           </blockquote>
         </motion.div>
